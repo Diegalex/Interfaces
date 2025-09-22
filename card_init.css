@@ -1,0 +1,43 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+}
+
+.tarjeta {
+  position: absolute;
+  top: 1%;
+  left: 35%;
+  width: 400px;
+  height: auto;
+  align-self: center;
+  align-items: center;
+  border: 2px solid black;
+  border-radius: 15px;
+
+}
+.tarjeta>img{
+    width: 380px;
+    height: auto;
+    align-self: center;
+}
+.tarjeta>h2{
+    margin-left: 10%;
+    font-size: 40;
+    color: black;
+}
+.tarjeta  .precio{
+    font-size: 30px;
+    color: blue;
+    margin-left: 35%;
+}
+.tarjeta>button{
+    color: purple;
+    border-color: purple;
+    margin: 10px;
+}
+.tarjeta>button:hover {
+  background-color: purple;
+  color: white;
+  margin: 10px;
+}
